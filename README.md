@@ -19,9 +19,21 @@ npm install @plasius/images
 
 ## Usage
 
+In a Node.js ES module, pass the avatar file as a Buffer. The validator
+rejects images if either dimension is below 64 or above 2048 pixels.
+
 ```ts
-import { validateImageUpload } from "@plasius/images";
+import { readFile, writeFile } from "node:fs/promises";
+import { validateAvatarImage } from "@plasius/images";
+
+const input = await readFile("avatar.png");
+const { safeBuffer } = await validateAvatarImage(input);
+await writeFile("validated.png", safeBuffer);
 ```
+
+The returned `width`, `height`, `format` and `size` describe the input.
+`size` is measured in bytes. Save or upload `safeBuffer` for the validated
+PNG and use `safeBuffer.length` for its byte count.
 
 SVG avatar uploads intentionally support a restricted subset of SVG. The
 validator rejects CSS-bearing SVG content such as `<style>` elements, inline
