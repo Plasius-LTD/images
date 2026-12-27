@@ -15,6 +15,20 @@ The format is based on **[Keep a Changelog](https://keepachangelog.com/en/1.1.0/
   - (placeholder)
 
 - **Fixed**
+  - (placeholder)
+
+- **Security**
+  - (placeholder)
+
+## [1.0.29] - 2026-12-27
+
+- **Added**
+  - (placeholder)
+
+- **Changed**
+  - (placeholder)
+
+- **Fixed**
   - Corrected the README to use `validateAvatarImage` and show how to save the validated PNG from `safeBuffer`.
 
 - **Security**
@@ -418,7 +432,7 @@ Never publish locally or manually promote versioned changelog sections. Rollback
 
 ---
 
-[Unreleased]: https://github.com/Plasius-LTD/images/compare/v1.0.28...HEAD
+[Unreleased]: https://github.com/Plasius-LTD/images/compare/v1.0.29...HEAD
 
 ## [1.0.0] - 2026-02-11
 
@@ -458,3 +472,4 @@ Never publish locally or manually promote versioned changelog sections. Rollback
 [1.0.26]: https://github.com/Plasius-LTD/images/releases/tag/v1.0.26
 [1.0.27]: https://github.com/Plasius-LTD/images/releases/tag/v1.0.27
 [1.0.28]: https://github.com/Plasius-LTD/images/releases/tag/v1.0.28
+[1.0.29]: https://github.com/Plasius-LTD/images/releases/tag/v1.0.29
